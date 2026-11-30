@@ -685,6 +685,17 @@
       "may_contain": []
     },
     {
+      "code": "YH14",
+      "name": "Vegane Garnelen mit Kokos",
+      "ingredients": "Wasser, Kartoffelstärke, Paniermehl (Weizenmehl, Wasser, raffiniertes Kokosöl, Salz, Sojapulver, Hefe, Maisstärke, Mehlbehandlungsmittel: Calciumsulfat, Ammoniumhydrogencarbonat, Magnesiumcarbonat; Hefeextrakt, Farbstoff: Beta-Carotin), Sojaöl, Weizenfaser, Sojaproteinpulver ohne Gentechnik, Geliermittel (Carrageen, Konjakmehl), Kelp-Extrakt, Zucker, Salz, Farbstoff: Paprikaextrakt",
+      "contains_allergens": [
+        "Gluten",
+        "Weizen",
+        "Soja"
+      ],
+      "may_contain": []
+    },
+    {
       "code": "AZ06",
       "name": "Veganer Snack mit Tintenfischgeschmack",
       "ingredients": "Texturiertes Sojaprotein ohne Gentechnik, Zucker, Rapsöl, Salz, Geschmacksverstärker (Mononatriumglutamat, Dinatriumguanylat und Dinatriuminosinat pflanzlichen Ursprungs), Feuchthaltemittel: Sorbit, Gewürze (Süßholz), Konservierungsstoff: Kaliumsorbat, Antioxidationsmittel: Vitamin E",

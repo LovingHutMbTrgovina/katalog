@@ -1057,6 +1057,28 @@
       "badges": []
     },
     {
+      "id": 49,
+      "code": "YH14",
+      "available": true,
+      "weight": "250g",
+      "price": 5.75,
+      "currency": "EUR",
+      "image": "images/YH14.jpg",
+      "nutrition_per": "100g",
+      "nutrition": {
+        "energy_kj": 803,
+        "energy_kcal": 192,
+        "fat_g": 10,
+        "saturated_fat_g": 1.9,
+        "carbohydrates_g": 23,
+        "sugars_g": 3,
+        "fibre_g": 3.1,
+        "protein_g": 2.3,
+        "salt_g": 1.1
+      },
+      "badges": []
+    },
+    {
       "id": 50,
       "code": "AZ06",
       "available": true,

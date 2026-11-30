@@ -689,6 +689,17 @@
       "may_contain": []
     },
     {
+      "code": "YH14",
+      "name": "Vegan coconut shrimps",
+      "ingredients": "Water, potato starch, breadcrumbs (wheat flour, water, refined coconut oil, salt, soy powder, yeast, corn starch, flour treatment agents: calcium sulphate, ammonium bicarbonate, magnesium carbonate; yeast extract, colour: beta-carotene), soybean oil, wheat fibre, non-GMO soy protein powder, gelling agents (carrageenan, konjac flour), kelp extract, sugar, salt, colour: paprika extract",
+      "contains_allergens": [
+        "gluten",
+        "wheat",
+        "soy"
+      ],
+      "may_contain": []
+    },
+    {
       "code": "AZ06",
       "name": "Vegan squid-flavoured snack",
       "ingredients": "Non-GMO textured soy protein, sugar, canola oil, salt, flavour enhancers (monosodium glutamate, plant-derived disodium guanylate and disodium inosinate), humectant: sorbitol, spices (licorice), preservative: potassium sorbate, antioxidant: vitamin E",
