@@ -582,6 +582,57 @@
       ]
     },
     {
+      "code": "YH13",
+      "name": "Vegan lemon fish steak",
+      "ingredients": "Water, soybean oil, non-GMO textured soy protein, textured wheat protein, non-GMO soy protein isolate, breadcrumbs (wheat flour, water, refined coconut oil, salt, soy powder, yeast, corn starch, flour treatment agents: calcium sulphate, ammonium bicarbonate, magnesium carbonate; yeast extract, colour: beta-carotene), tapioca starch, sugar, kelp extract, wheat protein powder, salt, vegan flavourings, lemon extract (1%), dried seaweed",
+      "contains_allergens": [
+        "gluten",
+        "wheat",
+        "soy"
+      ],
+      "may_contain": []
+    },
+    {
+      "code": "YH10",
+      "name": "Vegan lemon shrimps",
+      "ingredients": "Water, potato starch, breadcrumbs (wheat flour, water, refined coconut oil, salt, soy powder, yeast, corn starch, flour treatment agents: calcium sulphate, ammonium bicarbonate, magnesium carbonate; yeast extract, colour: beta-carotene), soybean oil, wheat fibre, non-GMO soy protein powder, gelling agents (carrageenan, konjac flour), lemon extract (1%), kelp extract, sugar, salt, colour: paprika extract",
+      "contains_allergens": [
+        "gluten",
+        "wheat",
+        "soy"
+      ],
+      "may_contain": []
+    },
+    {
+      "code": "AZ06",
+      "name": "Vegan squid-flavoured snack",
+      "ingredients": "Non-GMO textured soy protein, sugar, canola oil, salt, flavour enhancers (monosodium glutamate, plant-derived disodium guanylate and disodium inosinate), humectant: sorbitol, spices (licorice), preservative: potassium sorbate, antioxidant: vitamin E",
+      "contains_allergens": [
+        "gluten",
+        "soy"
+      ],
+      "may_contain": [
+        "sesame"
+      ]
+    },
+    {
+      "code": "CW09",
+      "name": "Vegan crispy squid rings",
+      "ingredients": "Water, thickeners (locust bean gum, seaweed gum, modified starch), soybean oil, sugar, salt, gelling agent: konjac flour, mirin, kelp extract, yeast extract, colour: calcium carbonate, acidity regulator: calcium oxide, glucose, white pepper, sweet potato powder, tempura mix (wheat flour, non-GMO corn starch, raising agent: sodium bicarbonate, breadcrumbs, chilli powder, colour: beta-carotene, celery powder), wheat protein, hydrolysed non-GMO soy protein, vegan flavourings",
+      "contains_allergens": [
+        "gluten",
+        "wheat",
+        "soy",
+        "celery"
+      ],
+      "may_contain": [
+        "eggs",
+        "milk",
+        "sesame",
+        "nuts"
+      ]
+    },
+    {
       "code": "Nuggets",
       "name": "Nuggets Chicken-Style",
       "ingredients": "Textured flavoured pea protein preparation (water, pea protein, rapeseed oil, citrus fibres, gelling agent (calcium alginate), natural flavouring), wheat flour, water, vegetable oils (sunflower, rapeseed oil), starch (contains wheat), wheat gluten, natural flavourings, thickener (methyl cellulose), salt, spices, potato protein, yeast extract, yeast, raising agent (diphosphates, sodium carbonates), spice extract.",
@@ -665,57 +716,6 @@
         "soy"
       ],
       "may_contain": []
-    },
-    {
-      "code": "YH13",
-      "name": "Vegan lemon fish steak",
-      "ingredients": "Water, soybean oil, non-GMO textured soy protein, textured wheat protein, non-GMO soy protein isolate, breadcrumbs (wheat flour, water, refined coconut oil, salt, soy powder, yeast, corn starch, flour treatment agents: calcium sulphate, ammonium bicarbonate, magnesium carbonate; yeast extract, colour: beta-carotene), tapioca starch, sugar, kelp extract, wheat protein powder, salt, vegan flavourings, lemon extract (1%), dried seaweed",
-      "contains_allergens": [
-        "gluten",
-        "wheat",
-        "soy"
-      ],
-      "may_contain": []
-    },
-    {
-      "code": "YH10",
-      "name": "Vegan lemon shrimps",
-      "ingredients": "Water, potato starch, breadcrumbs (wheat flour, water, refined coconut oil, salt, soy powder, yeast, corn starch, flour treatment agents: calcium sulphate, ammonium bicarbonate, magnesium carbonate; yeast extract, colour: beta-carotene), soybean oil, wheat fibre, non-GMO soy protein powder, gelling agents (carrageenan, konjac flour), lemon extract (1%), kelp extract, sugar, salt, colour: paprika extract",
-      "contains_allergens": [
-        "gluten",
-        "wheat",
-        "soy"
-      ],
-      "may_contain": []
-    },
-    {
-      "code": "AZ06",
-      "name": "Vegan squid-flavoured snack",
-      "ingredients": "Non-GMO textured soy protein, sugar, canola oil, salt, flavour enhancers (monosodium glutamate, plant-derived disodium guanylate and disodium inosinate), humectant: sorbitol, spices (licorice), preservative: potassium sorbate, antioxidant: vitamin E",
-      "contains_allergens": [
-        "gluten",
-        "soy"
-      ],
-      "may_contain": [
-        "sesame"
-      ]
-    },
-    {
-      "code": "CW09",
-      "name": "Vegan crispy squid rings",
-      "ingredients": "Water, thickeners (locust bean gum, seaweed gum, modified starch), soybean oil, sugar, salt, gelling agent: konjac flour, mirin, kelp extract, yeast extract, colour: calcium carbonate, acidity regulator: calcium oxide, glucose, white pepper, sweet potato powder, tempura mix (wheat flour, non-GMO corn starch, raising agent: sodium bicarbonate, breadcrumbs, chilli powder, colour: beta-carotene, celery powder), wheat protein, hydrolysed non-GMO soy protein, vegan flavourings",
-      "contains_allergens": [
-        "gluten",
-        "wheat",
-        "soy",
-        "celery"
-      ],
-      "may_contain": [
-        "eggs",
-        "milk",
-        "sesame",
-        "nuts"
-      ]
     },
     {
       "code": "Yeast_Flakes",
