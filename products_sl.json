@@ -578,57 +578,6 @@
       ]
     },
     {
-      "code": "YH13",
-      "name": "Veganski ribji zrezek z limono",
-      "ingredients": "Voda, sojino olje, teksturirane sojine beljakovine brez GSO, teksturirane pšenične beljakovine, izolat sojinih beljakovin brez GSO, drobtine (pšenična moka, voda, rafinirano kokosovo olje, sol, sojin prah, kvas, koruzni škrob, sredstva za obdelavo moke: kalcijev sulfat, amonijev hidrogenkarbonat, magnezijev karbonat; kvasni ekstrakt, barvilo: beta-karoten), tapiokin škrob, sladkor, izvleček alg kelp, pšenične beljakovine v prahu, sol, veganske arome, izvleček limone (1 %), posušene alge",
-      "contains_allergens": [
-        "pšenico",
-        "gluten",
-        "sojo"
-      ],
-      "may_contain": []
-    },
-    {
-      "code": "YH10",
-      "name": "Veganske kozice z limono",
-      "ingredients": "Voda, krompirjev škrob, drobtine (pšenična moka, voda, rafinirano kokosovo olje, sol, sojin prah, kvas, koruzni škrob, sredstva za obdelavo moke: kalcijev sulfat, amonijev hidrogenkarbonat, magnezijev karbonat; kvasni ekstrakt, barvilo: beta-karoten), sojino olje, pšenične vlaknine, sojine beljakovine v prahu brez GSO, želirni sredstvi (karagenan, konjakova moka), izvleček limone (1 %), izvleček alg kelp, sladkor, sol, barvilo: izvleček paprike",
-      "contains_allergens": [
-        "pšenico",
-        "gluten",
-        "sojo"
-      ],
-      "may_contain": []
-    },
-    {
-      "code": "AZ06",
-      "name": "Veganski prigrizek z okusom lignjev",
-      "ingredients": "Teksturirane sojine beljakovine brez GSO, sladkor, repično olje, sol, ojačevalci okusa (mononatrijev glutamat, dinatrijev gvanilat in dinatrijev inozinat rastlinskega izvora), sredstvo za ohranjanje vlage: sorbitol, začimbe (sladki koren), konzervans: kalijev sorbat, antioksidant: vitamin E",
-      "contains_allergens": [
-        "sojo",
-        "gluten"
-      ],
-      "may_contain": [
-        "sezama"
-      ]
-    },
-    {
-      "code": "CW09",
-      "name": "Veganski hrustljavi obročki lignjev",
-      "ingredients": "Voda, zgoščevalci (rožičeva moka, gumi iz morskih alg, modificirani škrob), sojino olje, sladkor, sol, želirno sredstvo: konjakova moka, mirin, izvleček alg kelp, kvasni ekstrakt, barvilo: kalcijev karbonat, sredstvo za uravnavanje kislosti: kalcijev oksid, glukoza, beli poper, batat v prahu, mešanica za tempuro (pšenična moka, koruzni škrob brez GSO, sredstvo za vzhajanje: natrijev hidrogenkarbonat, drobtine, čili v prahu, barvilo: beta-karoten, zelena v prahu), pšenične beljakovine, hidrolizirane sojine beljakovine brez GSO, veganske arome",
-      "contains_allergens": [
-        "pšenico",
-        "gluten",
-        "sojo",
-        "zeleno"
-      ],
-      "may_contain": [
-        "jajc",
-        "mleka",
-        "sezama",
-        "oreščkov"
-      ]
-    },
-    {
       "code": "Nuggets",
       "name": "Nageci - Chicken-Style",
       "ingredients": "Pripravek iz teksturiranih aromatiziranih grahovih beljakovin (voda, grahove beljakovine, repično olje, citrusna vlakna, želirno sredstvo (kalcijev alginat), naravna aroma), pšenična moka, voda, rastlinska olja (sončnično, repično olje), škrob (vsebuje pšenico), pšenični gluten, naravne arome, sredstvo za zgoščevanje (metilceluloza), sol, začimbe, krompirjeve beljakovine, ekstrakt kvasa, kvas, sredstvo za vzhajanje (difosfati, natrijevi karbonati), ekstrakt začimb.",
@@ -711,6 +660,57 @@
         "sojo"
       ],
       "may_contain": []
+    },
+    {
+      "code": "YH13",
+      "name": "Veganski ribji zrezek z limono",
+      "ingredients": "Voda, sojino olje, teksturirane sojine beljakovine brez GSO, teksturirane pšenične beljakovine, izolat sojinih beljakovin brez GSO, drobtine (pšenična moka, voda, rafinirano kokosovo olje, sol, sojin prah, kvas, koruzni škrob, sredstva za obdelavo moke: kalcijev sulfat, amonijev hidrogenkarbonat, magnezijev karbonat; kvasni ekstrakt, barvilo: beta-karoten), tapiokin škrob, sladkor, izvleček alg kelp, pšenične beljakovine v prahu, sol, veganske arome, izvleček limone (1 %), posušene alge",
+      "contains_allergens": [
+        "pšenico",
+        "gluten",
+        "sojo"
+      ],
+      "may_contain": []
+    },
+    {
+      "code": "YH10",
+      "name": "Veganske kozice z limono",
+      "ingredients": "Voda, krompirjev škrob, drobtine (pšenična moka, voda, rafinirano kokosovo olje, sol, sojin prah, kvas, koruzni škrob, sredstva za obdelavo moke: kalcijev sulfat, amonijev hidrogenkarbonat, magnezijev karbonat; kvasni ekstrakt, barvilo: beta-karoten), sojino olje, pšenične vlaknine, sojine beljakovine v prahu brez GSO, želirni sredstvi (karagenan, konjakova moka), izvleček limone (1 %), izvleček alg kelp, sladkor, sol, barvilo: izvleček paprike",
+      "contains_allergens": [
+        "pšenico",
+        "gluten",
+        "sojo"
+      ],
+      "may_contain": []
+    },
+    {
+      "code": "AZ06",
+      "name": "Veganski prigrizek z okusom lignjev",
+      "ingredients": "Teksturirane sojine beljakovine brez GSO, sladkor, repično olje, sol, ojačevalci okusa (mononatrijev glutamat, dinatrijev gvanilat in dinatrijev inozinat rastlinskega izvora), sredstvo za ohranjanje vlage: sorbitol, začimbe (sladki koren), konzervans: kalijev sorbat, antioksidant: vitamin E",
+      "contains_allergens": [
+        "sojo",
+        "gluten"
+      ],
+      "may_contain": [
+        "sezama"
+      ]
+    },
+    {
+      "code": "CW09",
+      "name": "Veganski hrustljavi obročki lignjev",
+      "ingredients": "Voda, zgoščevalci (rožičeva moka, gumi iz morskih alg, modificirani škrob), sojino olje, sladkor, sol, želirno sredstvo: konjakova moka, mirin, izvleček alg kelp, kvasni ekstrakt, barvilo: kalcijev karbonat, sredstvo za uravnavanje kislosti: kalcijev oksid, glukoza, beli poper, batat v prahu, mešanica za tempuro (pšenična moka, koruzni škrob brez GSO, sredstvo za vzhajanje: natrijev hidrogenkarbonat, drobtine, čili v prahu, barvilo: beta-karoten, zelena v prahu), pšenične beljakovine, hidrolizirane sojine beljakovine brez GSO, veganske arome",
+      "contains_allergens": [
+        "pšenico",
+        "gluten",
+        "sojo",
+        "zeleno"
+      ],
+      "may_contain": [
+        "jajc",
+        "mleka",
+        "sezama",
+        "oreščkov"
+      ]
     },
     {
       "code": "Yeast_Flakes",
