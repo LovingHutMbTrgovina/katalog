@@ -712,6 +712,13 @@
         "Sesam",
         "Nüsse"
       ]
+    },
+    {
+      "code": "Yeast_Flakes",
+      "name": "Hefeflocken",
+      "ingredients": "Hefeflocken",
+      "contains_allergens": [],
+      "may_contain": []
     }
   ]
 }

@@ -716,6 +716,13 @@
         "sesame",
         "nuts"
       ]
+    },
+    {
+      "code": "Yeast_Flakes",
+      "name": "Nutritional yeast flakes",
+      "ingredients": "Yeast flakes",
+      "contains_allergens": [],
+      "may_contain": []
     }
   ]
 }

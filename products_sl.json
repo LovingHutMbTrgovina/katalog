@@ -711,6 +711,13 @@
         "sezama",
         "oreščkov"
       ]
+    },
+    {
+      "code": "Yeast_Flakes",
+      "name": "Kvasni kosmiči",
+      "ingredients": "Kvasni kosmiči",
+      "contains_allergens": [],
+      "may_contain": []
     }
   ]
 }
