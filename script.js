@@ -197,7 +197,9 @@ function buildCard(product, index) {
         nutritionHeading.textContent = translations[currentLang].nutrition;
     }
 
-    fragment.querySelector(".product-card__code").textContent = `${product.id}. (${product.code})`;
+    fragment.querySelector(".product-card__code").textContent = product.id
+        ? `${product.id}. (${product.code})`
+        : `(${product.code})`;
     fragment.querySelector(".product-card__title").textContent = product.name;
 
     const soldOutBadge = fragment.querySelector('[data-role="soldOutBadge"]');
