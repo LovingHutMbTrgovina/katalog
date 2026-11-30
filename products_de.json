@@ -661,6 +661,57 @@
         "Soja"
       ],
       "may_contain": []
+    },
+    {
+      "code": "YH13",
+      "name": "Veganes Fischsteak mit Zitrone",
+      "ingredients": "Wasser, Sojaöl, texturiertes Sojaprotein ohne Gentechnik, texturiertes Weizenprotein, Sojaproteinisolat ohne Gentechnik, Paniermehl (Weizenmehl, Wasser, raffiniertes Kokosöl, Salz, Sojapulver, Hefe, Maisstärke, Mehlbehandlungsmittel: Calciumsulfat, Ammoniumhydrogencarbonat, Magnesiumcarbonat; Hefeextrakt, Farbstoff: Beta-Carotin), Tapiokastärke, Zucker, Kelp-Extrakt, Weizenproteinpulver, Salz, vegane Aromen, Zitronenextrakt (1 %), getrocknete Algen",
+      "contains_allergens": [
+        "Gluten",
+        "Weizen",
+        "Soja"
+      ],
+      "may_contain": []
+    },
+    {
+      "code": "YH10",
+      "name": "Vegane Garnelen mit Zitrone",
+      "ingredients": "Wasser, Kartoffelstärke, Paniermehl (Weizenmehl, Wasser, raffiniertes Kokosöl, Salz, Sojapulver, Hefe, Maisstärke, Mehlbehandlungsmittel: Calciumsulfat, Ammoniumhydrogencarbonat, Magnesiumcarbonat; Hefeextrakt, Farbstoff: Beta-Carotin), Sojaöl, Weizenfaser, Sojaproteinpulver ohne Gentechnik, Geliermittel (Carrageen, Konjakmehl), Zitronenextrakt (1 %), Kelp-Extrakt, Zucker, Salz, Farbstoff: Paprikaextrakt",
+      "contains_allergens": [
+        "Gluten",
+        "Weizen",
+        "Soja"
+      ],
+      "may_contain": []
+    },
+    {
+      "code": "AZ06",
+      "name": "Veganer Snack mit Tintenfischgeschmack",
+      "ingredients": "Texturiertes Sojaprotein ohne Gentechnik, Zucker, Rapsöl, Salz, Geschmacksverstärker (Mononatriumglutamat, Dinatriumguanylat und Dinatriuminosinat pflanzlichen Ursprungs), Feuchthaltemittel: Sorbit, Gewürze (Süßholz), Konservierungsstoff: Kaliumsorbat, Antioxidationsmittel: Vitamin E",
+      "contains_allergens": [
+        "Soja",
+        "Gluten"
+      ],
+      "may_contain": [
+        "Sesam"
+      ]
+    },
+    {
+      "code": "CW09",
+      "name": "Vegane knusprige Tintenfischringe",
+      "ingredients": "Wasser, Verdickungsmittel (Johannisbrotkernmehl, Algengummi, modifizierte Stärke), Sojaöl, Zucker, Salz, Geliermittel: Konjakmehl, Mirin, Kelp-Extrakt, Hefeextrakt, Farbstoff: Calciumcarbonat, Säureregulator: Calciumoxid, Glukose, weißer Pfeffer, Süßkartoffelpulver, Tempura-Mischung (Weizenmehl, Maisstärke ohne Gentechnik, Backtriebmittel: Natriumhydrogencarbonat, Paniermehl, Chilipulver, Farbstoff: Beta-Carotin, Selleriepulver), Weizenprotein, hydrolysiertes Sojaprotein ohne Gentechnik, vegane Aromen",
+      "contains_allergens": [
+        "Gluten",
+        "Weizen",
+        "Soja",
+        "Sellerie"
+      ],
+      "may_contain": [
+        "Eier",
+        "Milch",
+        "Sesam",
+        "Nüsse"
+      ]
     }
   ]
 }

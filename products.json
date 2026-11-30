@@ -1011,6 +1011,93 @@
       "badges": [
         "gluten_free"
       ]
+    },
+    {
+      "id": 47,
+      "code": "YH13",
+      "available": true,
+      "weight": "300g",
+      "price": 5.7,
+      "currency": "EUR",
+      "image": "images/YH13.jpg",
+      "nutrition_per": "100g",
+      "nutrition": {
+        "energy_kj": 1073,
+        "energy_kcal": 256,
+        "fat_g": 15,
+        "saturated_fat_g": 4.5,
+        "carbohydrates_g": 19,
+        "sugars_g": 3.6,
+        "fibre_g": 1.3,
+        "protein_g": 12,
+        "salt_g": 1.3
+      },
+      "badges": []
+    },
+    {
+      "id": 48,
+      "code": "YH10",
+      "available": true,
+      "weight": "250g",
+      "price": 5.75,
+      "currency": "EUR",
+      "image": "images/YH10.jpg",
+      "nutrition_per": "100g",
+      "nutrition": {
+        "energy_kj": 803,
+        "energy_kcal": 192,
+        "fat_g": 10,
+        "saturated_fat_g": 1.9,
+        "carbohydrates_g": 23,
+        "sugars_g": 3,
+        "fibre_g": 3.1,
+        "protein_g": 2.3,
+        "salt_g": 1.1
+      },
+      "badges": []
+    },
+    {
+      "id": 50,
+      "code": "AZ06",
+      "available": true,
+      "weight": "75g",
+      "price": 4.55,
+      "currency": "EUR",
+      "image": "images/AZ06.jpg",
+      "nutrition_per": "100g",
+      "nutrition": {
+        "energy_kj": 1481,
+        "energy_kcal": 354,
+        "fat_g": 5,
+        "saturated_fat_g": 3.2,
+        "carbohydrates_g": 51,
+        "sugars_g": 19,
+        "protein_g": 27,
+        "salt_g": 1.2
+      },
+      "badges": []
+    },
+    {
+      "id": 51,
+      "code": "CW09",
+      "available": true,
+      "weight": "1000g",
+      "price": 21,
+      "currency": "EUR",
+      "image": "images/CW09.jpg",
+      "nutrition_per": "100g",
+      "nutrition": {
+        "energy_kj": 854,
+        "energy_kcal": 204,
+        "fat_g": 11,
+        "saturated_fat_g": 2,
+        "carbohydrates_g": 27,
+        "sugars_g": 2,
+        "fibre_g": 3,
+        "protein_g": 1,
+        "salt_g": 1.3
+      },
+      "badges": []
     }
   ]
 }
