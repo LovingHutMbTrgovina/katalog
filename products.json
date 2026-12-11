@@ -247,7 +247,7 @@
     {
       "id": 12,
       "code": "CW11",
-      "available": false ,
+      "available": true,
       "weight": "500g",
       "price": 8.6,
       "currency": "EUR",
@@ -292,7 +292,7 @@
     {
       "id": 14,
       "code": "GS03",
-      "available": false,
+      "available": true,
       "weight": "500g",
       "price": 7,
       "currency": "EUR",
@@ -800,7 +800,7 @@
     {
       "id": 37,
       "code": "D004b",
-      "available": false,
+      "available": true,
       "weight": "300g",
       "price": 7.4,
       "currency": "EUR",
